@@ -5,6 +5,7 @@ import { media } from "../../utils/media";
 export const CardContainer = styled.div`
   display: flex;
   flex-direction: column;
+  border: 2px solid #bbdefb;
   border-radius: 10px;
   padding: 10px;
   margin: 10px;
@@ -13,7 +14,9 @@ export const CardContainer = styled.div`
   text-align: center;
   cursor: pointer;
   transition: transform 0.2s;
-  background: ${coreCOlors.blue};
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  /* background: ${coreCOlors.blue};
+   */
   /* background: linear-gradient(
     135deg,
     #e0f7fa 0%,
@@ -68,7 +71,7 @@ export const CardContainer = styled.div`
 
 export const FilterButton = styled.button<{ $isActive: boolean }>`
   background-color: ${({ $isActive }) =>
-    $isActive ? "#29b6f6" : "transparent"};
+    $isActive ? "#bbdefb" : "transparent"};
   color: ${coreCOlors.black};
   margin: 5px;
   padding: 10px;

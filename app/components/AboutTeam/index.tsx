@@ -1,5 +1,10 @@
 import * as S from "./style";
 const AboutTeam = () => {
+  
+  const onClick = () => {
+    console.log("click");
+  };
+
   return (
     <S.Container>
       <S.ContentWrapper>
@@ -26,11 +31,11 @@ const AboutTeam = () => {
           <h3>Мы организуем:</h3>
           <S.CelebrationGrid>
             <S.CelebrationItem>Дни рождения</S.CelebrationItem>
-            <S.CelebrationItem>Свадьбы</S.CelebrationItem>
-            <S.CelebrationItem>Корпоративы</S.CelebrationItem>
+            {/* <S.CelebrationItem>Свадьбы</S.CelebrationItem> */}
+            {/* <S.CelebrationItem>Корпоративы</S.CelebrationItem> */}
             <S.CelebrationItem>Детские утренники</S.CelebrationItem>
             <S.CelebrationItem>Тематические вечеринки</S.CelebrationItem>
-            <S.CelebrationItem>Выпускные</S.CelebrationItem>
+            {/* <S.CelebrationItem>Выпускные</S.CelebrationItem> */}
           </S.CelebrationGrid>
 
           <S.MissionStatement>
@@ -39,7 +44,7 @@ const AboutTeam = () => {
             будет согревать вас долгие годы.
           </S.MissionStatement>
 
-          <S.CTAButton>Обсудить ваш праздник</S.CTAButton>
+          <S.CTAButton onClick={onClick}>Обсудить ваш праздник</S.CTAButton>
         </S.TextContent>
 
         {/* <S.DecorativeElement>
